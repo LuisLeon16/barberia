@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Milímetro — Barbería de precisión en San Salvador</title>
+  <meta name="description" content="Cortes al milímetro y citas al minuto. Fades, cortes clásicos y barba en San Benito, San Salvador. Reserva por WhatsApp y te sentamos a tu hora.">
+  <meta name="theme-color" content="#F2F0EB">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- Íconos SVG reutilizables -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 20.5l1.4-4.2A8.6 8.6 0 1 1 8 19.2l-4.5 1.3z"/><path fill="currentColor" d="M9.2 7.6c.3-.1.6 0 .7.3l.8 1.8c.1.3 0 .5-.1.7l-.6.7c.6 1.2 1.6 2.2 2.8 2.8l.7-.6c.2-.2.5-.2.7-.1l1.8.8c.3.1.4.4.3.7-.3 1-1.2 1.7-2.3 1.6-3.1-.3-5.6-2.8-5.9-5.9-.1-1.1.6-2 1.6-2.3z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M5 5l14 14M19 5L5 19"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="12" cy="12" r="4"/></g></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M14 3.5v11.2a3.3 3.3 0 1 1-3.3-3.3M14 3.5c.4 2.6 2.2 4.3 4.8 4.5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- SECCIÓN: Encabezado -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#contenido" aria-label="Milímetro Barbería, ir al inicio">
+        <span class="brand__mark" aria-hidden="true">mm</span>
+        <span class="brand__name">Milímetro</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ol class="site-nav__list">
+          <li><a href="#servicios"><span class="mono">01</span> Servicios</a></li>
+          <li><a href="#proceso"><span class="mono">02</span> Reserva</a></li>
+          <li><a href="#equipo"><span class="mono">03</span> Equipo</a></li>
+          <li><a href="#muestrario"><span class="mono">04</span> Trabajos</a></li>
+          <li><a href="#horario"><span class="mono">05</span> Horario</a></li>
+          <li><a href="#faq"><span class="mono">06</span> Dudas</a></li>
+        </ol>
+        <a class="btn btn--signal btn--sm" href="https://wa.me/503XXXXXXXX?text=Hola%20Mil%C3%ADmetro%2C%20quiero%20agendar%20una%20cita.%20%C2%BFCu%C3%A1ndo%20tienen%20espacio%3F" target="_blank" rel="noopener">
+          Reservar
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- SECCIÓN: Portada -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <p class="hero__meta mono reveal">Ficha 00 — Barbería de precisión · San Benito, San Salvador</p>
+
+        <h1 class="hero__title reveal" id="hero-title">
+          <span class="hero__line hero__line--wide">Cortes al</span>
+          <span class="hero__line hero__line--narrow">milímetro<span class="text-signal">.</span></span>
+          <span class="hero__line hero__line--wide">Citas al</span>
+          <span class="hero__line hero__line--narrow">minuto<span class="text-signal">.</span></span>
+        </h1>
+
+        <div class="hero__copy reveal">
+          <p class="hero__lead">Escribes por WhatsApp, te damos una hora exacta y a esa hora te sientas en la silla. Sin turnos, sin fila y sin «ahorita lo atienden».</p>
+          <div class="hero__actions">
+            <a class="btn btn--signal btn--lg" href="https://wa.me/503XXXXXXXX?text=Hola%20Mil%C3%ADmetro%2C%20quiero%20agendar%20una%20cita.%20%C2%BFCu%C3%A1ndo%20tienen%20espacio%3F" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+              Reservar por WhatsApp
+            </a>
+            <a class="btn btn--line btn--lg" href="#reserva">Arma tu cita</a>
+          </div>
+        </div>
+
+        <!-- Ficha técnica en vivo (reloj y estado se calculan en main.js) -->
+        <aside class="spec-card reveal" aria-label="Estado de la barbería ahora">
+          <div class="spec-card__head">
+            <span class="mono">Hora local</span>
+            <span class="spec-card__dot" data-status-dot aria-hidden="true"></span>
+          </div>
+          <p class="spec-card__clock mono" data-clock>--:--</p>
+          <dl class="spec-card__list">
+            <div><dt>Estado</dt><dd data-status>Consulta el horario</dd></div>
+            <div><dt>Respuesta en WhatsApp</dt><dd>≈ 5 min</dd></div>
+            <div><dt>Tolerancia de espera</dt><dd>10 min máx.</dd></div>
+            <div><dt>Corte desde</dt><dd>$12.00</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <!-- Regla milimétrica decorativa: se dibuja al cargar -->
+      <div class="ruler" aria-hidden="true">
+        <div class="ruler__ticks"></div>
+        <div class="ruler__nums mono"><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span><span>50</span><span>60</span><span>mm</span></div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Servicios y precios -->
+    <section class="section" id="servicios" aria-labelledby="servicios-title">
+      <div class="container grid">
+        <header class="section-label reveal">
+          <p class="mono">01 / Servicios</p>
+        </header>
+        <div class="section-body">
+          <h2 class="section-title reveal" id="servicios-title">Lista de precios.<br><span class="muted-title">Sin «depende».</span></h2>
+          <p class="section-lead reveal">El precio que ves es el que pagas e incluye lavado, secado y acabado. Arma tu cita aquí: eliges servicio y barbero, y el mensaje de WhatsApp ya va escrito. Te respondemos con el primer horario libre.</p>
+        </div>
+
+        <!-- Reservador: radios nativos (funcionan con teclado y sin JS); main.js arma el mensaje -->
+        <form class="booker" id="reserva" data-booker aria-label="Arma tu cita" onsubmit="return false">
+          <div class="booker__steps">
+            <fieldset class="step reveal">
+              <legend class="step__legend"><span class="mono">Paso 1</span> ¿Qué te hacemos?</legend>
+              <div class="svc-grid">
+                <label class="svc svc--featured">
+                  <input class="svc__input" type="radio" name="servicio" value="Corte + barba" data-min="75" data-price="22">
+                  <span class="svc__img"><img class="real-photo" src="assets/img/servicio-corte-barba.jpg" alt="Barbero recortando barba y cabello con peine y tijera" loading="lazy" onerror="this.remove()"></span>
+                  <span class="svc__body">
+                    <span class="svc__fig mono">Fig. 01 · Más pedido</span>
+                    <span class="svc__name">Corte + barba</span>
+                    <span class="svc__detail">Corte a elección, perfilado a navaja y toalla caliente.</span>
+                    <span class="svc__meta mono"><span>75 min</span><span class="svc__price">$22</span></span>
+                  </span>
+                  <span class="svc__check mono" aria-hidden="true">Elegido</span>
+                </label>
+                <label class="svc">
+                  <input class="svc__input" type="radio" name="servicio" value="Corte clásico" data-min="40" data-price="12">
+                  <span class="svc__img"><img class="real-photo" src="assets/img/servicio-clasico.jpg" alt="Cliente con corte clásico peinado hacia atrás en la silla" loading="lazy" onerror="this.remove()"></span>
+                  <span class="svc__body">
+                    <span class="svc__fig mono">Fig. 02</span>
+                    <span class="svc__name">Corte clásico</span>
+                    <span class="svc__detail">Tijera y máquina, acabado con navaja en nuca y patillas.</span>
+                    <span class="svc__meta mono"><span>40 min</span><span class="svc__price">$12</span></span>
+                  </span>
+                  <span class="svc__check mono" aria-hidden="true">Elegido</span>
+                </label>
+                <label class="svc">
+                  <input class="svc__input" type="radio" name="servicio" value="Fade de precisión" data-min="50" data-price="15">
+                  <span class="svc__img"><img class="real-photo" src="assets/img/servicio-fade.jpg" alt="Barbero marcando un fade alto con máquina y peine" loading="lazy" onerror="this.remove()"></span>
+                  <span class="svc__body">
+                    <span class="svc__fig mono">Fig. 03</span>
+                    <span class="svc__name">Fade de precisión</span>
+                    <span class="svc__detail">Low, mid, high o skin. Degradado sin saltos.</span>
+                    <span class="svc__meta mono"><span>50 min</span><span class="svc__price">$15</span></span>
+                  </span>
+                  <span class="svc__check mono" aria-hidden="true">Elegido</span>
+                </label>
+                <label class="svc">
+                  <input class="svc__input" type="radio" name="servicio" value="Perfilado de barba" data-min="25" data-price="8">
+                  <span class="svc__img"><img class="real-photo" src="assets/img/servicio-perfilado.jpg" alt="Afeitado a navaja con vapor de toalla caliente" loading="lazy" onerror="this.remove()"></span>
+                  <span class="svc__body">
+                    <span class="svc__fig mono">Fig. 04</span>
+                    <span class="svc__name">Perfilado de barba</span>
+                    <span class="svc__detail">Contorno a navaja, toalla caliente y aceite.</span>
+                    <span class="svc__meta mono"><span>25 min</span><span class="svc__price">$8</span></span>
+                  </span>
+                  <span class="svc__check mono" aria-hidden="true">Elegido</span>
+                </label>
+                <label class="svc">
+                  <input class="svc__input" type="radio" name="servicio" value="Corte junior" data-min="30" data-price="10">
+                  <span class="svc__img"><img class="real-photo" src="assets/img/servicio-junior.jpg" alt="Niño con corte recién hecho en la silla de la barbería" loading="lazy" onerror="this.remove()"></span>
+                  <span class="svc__body">
+                    <span class="svc__fig mono">Fig. 05</span>
+                    <span class="svc__name">Corte junior</span>
+                    <span class="svc__detail">Hasta 12 años. Paciencia incluida.</span>
+                    <span class="svc__meta mono"><span>30 min</span><span class="svc__price">$10</span></span>
+                  </span>
+                  <span class="svc__check mono" aria-hidden="true">Elegido</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="step reveal">
+              <legend class="step__legend"><span class="mono">Paso 2</span> ¿Con quién?</legend>
+              <div class="pick-row">
+                <label class="pick">
+                  <input class="pick__input" type="radio" name="barbero" value="El primero libre" checked>
+                  <span class="pick__face pick__face--any mono" aria-hidden="true">1º</span>
+                  <span class="pick__text"><strong>El primero libre</strong><small>Te sentamos antes</small></span>
+                </label>
+                <label class="pick">
+                  <input class="pick__input" type="radio" name="barbero" value="Ricardo">
+                  <img class="pick__face" src="assets/img/barbero-ricardo-mini.jpg" alt="" loading="lazy" onerror="this.remove()">
+                  <span class="pick__text"><strong>Ricardo</strong><small>Fades</small></span>
+                </label>
+                <label class="pick">
+                  <input class="pick__input" type="radio" name="barbero" value="Mauricio">
+                  <img class="pick__face" src="assets/img/barbero-mauricio-mini.jpg" alt="" loading="lazy" onerror="this.remove()">
+                  <span class="pick__text"><strong>Mauricio</strong><small>Barba y navaja</small></span>
+                </label>
+                <label class="pick">
+                  <input class="pick__input" type="radio" name="barbero" value="Kevin">
+                  <img class="pick__face" src="assets/img/barbero-kevin-mini.jpg" alt="" loading="lazy" onerror="this.remove()">
+                  <span class="pick__text"><strong>Kevin</strong><small>Texturas y rizos</small></span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
+          <!-- Ticket: resumen en vivo -->
+          <aside class="ticket reveal" aria-label="Resumen de tu cita">
+            <p class="ticket__head mono"><span>Orden de servicio</span><span>Milímetro</span></p>
+            <dl class="ticket__list" aria-live="polite">
+              <div><dt>Servicio</dt><dd data-t="servicio">Elige uno</dd></div>
+              <div><dt>Barbero</dt><dd data-t="barbero">El primero libre</dd></div>
+              <div><dt>Horario</dt><dd data-t="hora">Lo coordinamos por WhatsApp</dd></div>
+              <div><dt>Duración</dt><dd data-t="duracion">—</dd></div>
+            </dl>
+            <p class="ticket__total"><span class="mono">Total</span><span data-t="total">$0</span></p>
+            <a class="btn btn--signal btn--lg ticket__cta" data-t-cta href="https://wa.me/503XXXXXXXX?text=Hola%20Mil%C3%ADmetro%2C%20quiero%20agendar%20una%20cita.%20%C2%BFCu%C3%A1ndo%20tienen%20espacio%3F" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+              Enviar reserva por WhatsApp
+            </a>
+            <p class="ticket__fine mono">Tolerancia 10 min · si esperas más, va por nuestra cuenta</p>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Proceso de reserva -->
+    <section class="section section--band" id="proceso" aria-labelledby="proceso-title">
+      <div class="container grid">
+        <header class="section-label reveal">
+          <p class="mono">02 / Reserva</p>
+        </header>
+        <div class="section-body">
+          <h2 class="section-title reveal" id="proceso-title">Del mensaje a la silla<br><span class="muted-title">en tres marcas de tiempo.</span></h2>
+
+          <ol class="timeline">
+            <li class="timeline__step reveal">
+              <span class="timeline__time mono">T + 0:00</span>
+              <h3 class="timeline__title">Escribes</h3>
+              <p>Un WhatsApp con el servicio y el barbero que prefieres. Nada de llamar ni de llenar formularios.</p>
+            </li>
+            <li class="timeline__step reveal">
+              <span class="timeline__time mono">T + 0:05</span>
+              <h3 class="timeline__title">Confirmamos</h3>
+              <p>Te respondemos con los horarios libres y te confirmamos hora exacta, y te enviamos un recordatorio 2 horas antes.</p>
+            </li>
+            <li class="timeline__step timeline__step--end reveal">
+              <span class="timeline__time mono">T = tu hora</span>
+              <h3 class="timeline__title">Te sientas</h3>
+              <p>Llegas y empezamos. Si te hacemos esperar más de 10 minutos, el corte es gratis.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Garantía -->
+    <section class="guarantee" aria-labelledby="garantia-title">
+      <div class="container guarantee__grid">
+        <p class="guarantee__figure reveal" aria-hidden="true">10<span>min</span></p>
+        <div class="guarantee__copy reveal">
+          <p class="mono guarantee__kicker">Garantía de puntualidad</p>
+          <h2 class="guarantee__title" id="garantia-title">Si esperas más de 10 minutos después de tu hora, el corte va por nuestra cuenta.</h2>
+          <p class="guarantee__note">Sin letra pequeña. Lo medimos desde la hora confirmada en tu WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Equipo -->
+    <section class="section" id="equipo" aria-labelledby="equipo-title">
+      <div class="container grid">
+        <header class="section-label reveal">
+          <p class="mono">03 / Equipo</p>
+        </header>
+        <div class="section-body">
+          <h2 class="section-title reveal" id="equipo-title">Tres barberos.<br><span class="muted-title">Tres especialidades.</span></h2>
+
+          <ul class="crew-cards">
+            <li class="crew-card reveal">
+              <div class="crew-card__img">
+                <img class="real-photo" src="assets/img/barbero-ricardo.jpg" alt="Ricardo, barbero, revisando el corte de un cliente" loading="lazy" onerror="this.remove()">
+                <span class="crew-card__code mono" aria-hidden="true">B-01</span>
+              </div>
+              <h3 class="crew-card__name">Ricardo Peña</h3>
+              <p class="crew-card__spec">Fades y skin fades</p>
+              <p class="crew-card__years mono">11 años en la silla</p>
+              <a class="row-link" href="#reserva" data-pick-barber="Ricardo">Reservar con Ricardo<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            </li>
+            <li class="crew-card reveal">
+              <div class="crew-card__img">
+                <img class="real-photo" src="assets/img/barbero-mauricio.jpg" alt="Mauricio, barbero de brazos tatuados, trabajando con máquina" loading="lazy" onerror="this.remove()">
+                <span class="crew-card__code mono" aria-hidden="true">B-02</span>
+              </div>
+              <h3 class="crew-card__name">Mauricio Saravia</h3>
+              <p class="crew-card__spec">Barba clásica y navaja</p>
+              <p class="crew-card__years mono">9 años en la silla</p>
+              <a class="row-link" href="#reserva" data-pick-barber="Mauricio">Reservar con Mauricio<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            </li>
+            <li class="crew-card reveal">
+              <div class="crew-card__img">
+                <img class="real-photo" src="assets/img/barbero-kevin.jpg" alt="Kevin, barbero, perfilando a un cliente de cabello rizado" loading="lazy" onerror="this.remove()">
+                <span class="crew-card__code mono" aria-hidden="true">B-03</span>
+              </div>
+              <h3 class="crew-card__name">Kevin López</h3>
+              <p class="crew-card__spec">Texturas, crops y cabello rizado</p>
+              <p class="crew-card__years mono">6 años en la silla</p>
+              <a class="row-link" href="#reserva" data-pick-barber="Kevin">Reservar con Kevin<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Muestrario de trabajos -->
+    <section class="section section--band" id="muestrario" aria-labelledby="muestrario-title">
+      <div class="container grid">
+        <header class="section-label reveal">
+          <p class="mono">04 / Muestrario</p>
+        </header>
+        <div class="section-body">
+          <h2 class="section-title reveal" id="muestrario-title">Trabajos recientes.<br><span class="muted-title">Con su ficha técnica.</span></h2>
+        </div>
+
+        <!-- Reemplaza cada .plate__img por <img src="assets/img/trabajo-1.jpg" alt="..."> -->
+        <div class="plates">
+          <figure class="plate plate--a reveal">
+            <div class="plate__img" role="img" aria-label="Low fade con textura en la parte superior y barba, vista lateral"><img class="real-photo" src="assets/img/trabajo-1.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+            <figcaption><span class="mono">Fig. 01</span> Low fade · guarda 0 → 2 · 50 min</figcaption>
+          </figure>
+          <figure class="plate plate--b reveal">
+            <div class="plate__img" role="img" aria-label="Barbero perfilando la barba con tijera"><img class="real-photo" src="assets/img/trabajo-2.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+            <figcaption><span class="mono">Fig. 02</span> Perfilado · navaja · 25 min</figcaption>
+          </figure>
+          <figure class="plate plate--c reveal">
+            <div class="plate__img" role="img" aria-label="Corte con volumen y textura arriba, vista frontal"><img class="real-photo" src="assets/img/trabajo-3.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+            <figcaption><span class="mono">Fig. 03</span> Crop texturizado · tijera · 45 min</figcaption>
+          </figure>
+          <figure class="plate plate--d reveal">
+            <div class="plate__img" role="img" aria-label="Barbero peinando un corte clásico con raya lateral"><img class="real-photo" src="assets/img/trabajo-4.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+            <figcaption><span class="mono">Fig. 04</span> Clásico con raya · guarda 3 · 40 min</figcaption>
+          </figure>
+        </div>
+        <p class="plates__more reveal"><a class="row-link" href="https://instagram.com/" target="_blank" rel="noopener">Ver más trabajos en Instagram<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg><span class="visually-hidden">(se abre en una pestaña nueva)</span></a></p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Testimonios -->
+    <section class="section" aria-labelledby="testimonios-title">
+      <div class="container grid">
+        <header class="section-label reveal">
+          <p class="mono">Reseñas · 4.9 / 5</p>
+        </header>
+        <div class="section-body testimonials">
+          <h2 class="visually-hidden" id="testimonios-title">Testimonios de clientes</h2>
+          <figure class="pull-quote reveal">
+            <blockquote>
+              <p>“Me citaron a las 5:40. Entré a las 5:40. No sabía que eso podía pasar en una barbería.”</p>
+            </blockquote>
+            <figcaption><strong>Andrés V.</strong> <span class="mono">· Google Maps · ★★★★★</span></figcaption>
+          </figure>
+          <div class="quotes-side">
+            <figure class="small-quote reveal">
+              <blockquote><p>“El fade más limpio que me han hecho. Ricardo trabaja como si midiera con regla.”</p></blockquote>
+              <figcaption><strong>Daniel R.</strong> <span class="mono">· Instagram</span></figcaption>
+            </figure>
+            <figure class="small-quote reveal">
+              <blockquote><p>“Precio claro desde el primer mensaje. Pagué exactamente lo que decía la lista.”</p></blockquote>
+              <figcaption><strong>Óscar M.</strong> <span class="mono">· Google Maps</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Horario y ubicación -->
+    <section class="section section--band" id="horario" aria-labelledby="horario-title">
+      <div class="container grid">
+        <header class="section-label reveal">
+          <p class="mono">05 / Horario</p>
+        </header>
+        <div class="section-body location">
+          <div class="location__hours reveal">
+            <h2 class="section-title" id="horario-title">Horario.</h2>
+            <table class="timetable mono">
+              <caption class="visually-hidden">Horario de atención por día</caption>
+              <tbody>
+                <tr data-day="1"><th scope="row">Lun</th><td>10:00</td><td>19:00</td></tr>
+                <tr data-day="2"><th scope="row">Mar</th><td>10:00</td><td>19:00</td></tr>
+                <tr data-day="3"><th scope="row">Mié</th><td>10:00</td><td>19:00</td></tr>
+                <tr data-day="4"><th scope="row">Jue</th><td>10:00</td><td>20:00</td></tr>
+                <tr data-day="5"><th scope="row">Vie</th><td>10:00</td><td>20:00</td></tr>
+                <tr data-day="6"><th scope="row">Sáb</th><td>08:00</td><td>18:00</td></tr>
+                <tr data-day="0"><th scope="row">Dom</th><td colspan="2">Cerrado</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="location__place reveal">
+            <!-- Mapa: reemplaza .map-sheet por un <iframe> de Google Maps (ver README) -->
+            <div class="map-sheet" role="img" aria-label="Plano ilustrativo de la ubicación en la Colonia San Benito">
+              <span class="map-sheet__mark" aria-hidden="true"></span>
+              <span class="map-sheet__coords mono" aria-hidden="true">13.70° N · 89.24° O</span>
+            </div>
+            <address class="address">
+              Calle La Reforma #210, local 3<br>
+              Col. San Benito, San Salvador<br>
+              <a href="tel:+503XXXXXXXX" class="mono">+503 XXXX-XXXX</a>
+            </address>
+            <a class="row-link" href="https://maps.google.com/?q=Colonia+San+Benito+San+Salvador" target="_blank" rel="noopener">Abrir en Google Maps<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg><span class="visually-hidden">(se abre en una pestaña nueva)</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Preguntas frecuentes -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container grid">
+        <header class="section-label reveal">
+          <p class="mono">06 / Dudas</p>
+        </header>
+        <div class="section-body">
+          <h2 class="section-title reveal" id="faq-title">Preguntas frecuentes.</h2>
+          <div class="faq">
+            <details class="faq__item reveal">
+              <summary>¿Atienden sin cita?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+              <p>Solo si hay un espacio libre entre citas. Para no esperar, reserva por WhatsApp; aunque sea con 30 minutos de anticipación suele haber lugar.</p>
+            </details>
+            <details class="faq__item reveal">
+              <summary>¿Qué pasa si llego tarde?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+              <p>Te esperamos 10 minutos. Después de eso movemos tu cita al siguiente espacio disponible, sin costo, para no retrasar al cliente siguiente.</p>
+            </details>
+            <details class="faq__item reveal">
+              <summary>¿Cómo funciona la garantía de puntualidad?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+              <p>Si llegaste a tiempo y te sentamos más de 10 minutos después de la hora confirmada, ese servicio no se cobra.</p>
+            </details>
+            <details class="faq__item reveal">
+              <summary>¿Qué formas de pago aceptan?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+              <p>Efectivo, tarjeta, transferencia y Bitcoin.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: CTA final -->
+    <section class="final-cta" aria-labelledby="final-title">
+      <div class="container">
+        <h2 class="final-cta__title reveal" id="final-title">¿A qué hora<br>te esperamos<span class="text-signal">?</span></h2>
+        <div class="final-cta__row reveal">
+          <p class="mono">Respuesta promedio: 5 minutos · Lun–Sáb</p>
+          <a class="btn btn--signal btn--lg" href="https://wa.me/503XXXXXXXX?text=Hola%20Mil%C3%ADmetro%2C%20quiero%20agendar%20una%20cita.%20%C2%BFCu%C3%A1ndo%20tienen%20espacio%3F" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+            Escribir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SECCIÓN: Pie de página -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <p class="brand"><span class="brand__mark" aria-hidden="true">mm</span><span class="brand__name">Milímetro</span></p>
+      <p class="mono site-footer__meta">© <span data-year>2026</span> Milímetro Barbería · San Salvador</p>
+      <ul class="social" aria-label="Redes sociales">
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a></li>
+        <li><a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"></use></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- SECCIÓN: WhatsApp flotante -->
+  <a class="wa-float" href="https://wa.me/503XXXXXXXX?text=Hola%20Mil%C3%ADmetro%2C%20quiero%20agendar%20una%20cita.%20%C2%BFCu%C3%A1ndo%20tienen%20espacio%3F" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp">
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+    <span class="wa-float__label" aria-hidden="true">WhatsApp</span>
+  </a>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

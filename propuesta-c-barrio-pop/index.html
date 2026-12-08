@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fresco Barbershop — Fresco desde el primer mensaje | Santa Tecla</title>
+  <meta name="description" content="Fades, diseños y barba en Santa Tecla. Reserva por WhatsApp en 30 segundos, sin fila. Desde $12.">
+  <meta name="theme-color" content="#1E3CFF">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- Íconos SVG reutilizables -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.5 20.5l1.4-4.2A8.6 8.6 0 1 1 8 19.2l-4.5 1.3z"/><path fill="currentColor" d="M9.2 7.6c.3-.1.6 0 .7.3l.8 1.8c.1.3 0 .5-.1.7l-.6.7c.6 1.2 1.6 2.2 2.8 2.8l.7-.6c.2-.2.5-.2.7-.1l1.8.8c.3.1.4.4.3.7-.3 1-1.2 1.7-2.3 1.6-3.1-.3-5.6-2.8-5.9-5.9-.1-1.1.6-2 1.6-2.3z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5l2.2 7.3 7.3 2.2-7.3 2.2L12 20.5l-2.2-7.3L2.5 11l7.3-2.2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M14 3.5v11.2a3.3 3.3 0 1 1-3.3-3.3M14 3.5c.4 2.6 2.2 4.3 4.8 4.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- SECCIÓN: Encabezado -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#contenido" aria-label="Fresco Barbershop, ir al inicio">fresco<span aria-hidden="true">*</span></a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ul class="site-nav__list">
+          <li><a href="#menu-precios">Menú</a></li>
+          <li><a href="#como-reservar">Cómo reservar</a></li>
+          <li><a href="#crew">La crew</a></li>
+          <li><a href="#donde">Dónde</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--acid btn--sm" href="https://wa.me/503XXXXXXXX?text=Hola%20Fresco%2C%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener">Reservar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- SECCIÓN: Portada -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__l1">Fresco</span>
+            <span class="hero__l2">desde el primer</span>
+            <span class="hero__l3">mensaje</span>
+          </h1>
+          <p class="hero__lead">Fades, diseños y barba en Santa Tecla. Mandas un WhatsApp, te damos hora y llegas directo a la silla. Cero fila, cero «ya casi».</p>
+          <div class="hero__actions">
+            <a class="btn btn--acid btn--lg" href="https://wa.me/503XXXXXXXX?text=Hola%20Fresco%2C%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+              Reservar por WhatsApp
+            </a>
+            <a class="btn btn--outline-light btn--lg" href="#menu-precios">Ver el menú</a>
+          </div>
+        </div>
+
+        <div class="hero__art">
+          <!-- Foto principal: reemplaza .snap__img por <img src="assets/img/hero.jpg" alt="..."> -->
+          <figure class="snap" data-depth="0.4">
+            <div class="snap__img" role="img" aria-label="Cliente en la silla mientras le perfilan la barba"><img class="real-photo" src="assets/img/hero.jpg" alt="" onerror="this.remove()"></div>
+            <figcaption>perfilado de hoy · 4:20 pm</figcaption>
+          </figure>
+
+          <!-- Stickers decorativos: la misma info aparece en texto en la página -->
+          <div class="stickers" aria-hidden="true">
+            <span class="sticker sticker--circle" data-depth="1.2">cita en<br><b>30 s</b></span>
+            <span class="sticker sticker--pill" data-depth="0.8">sin fila ✓</span>
+            <span class="sticker sticker--burst" data-depth="1.6">desde<br><b>$12</b></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Marquesina de servicios (decorativa) -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Corte $12</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Fade $15</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Diseño +$5</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Barba $8</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Combo $22</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Sin fila</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Corte $12</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Fade $15</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Diseño +$5</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Barba $8</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Combo $22</span><svg class="icon"><use href="#i-spark"></use></svg>
+        <span>Sin fila</span><svg class="icon"><use href="#i-spark"></use></svg>
+      </div>
+    </div>
+
+    <!-- SECCIÓN: Menú de servicios y precios -->
+    <section class="section section--cream" id="menu-precios" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title" id="menu-title">El menú<span class="dot">.</span></h2>
+          <p class="section-lead">Precio cerrado, sin sorpresas al pagar. Toca un servicio y te abre WhatsApp con el mensaje ya escrito.</p>
+        </header>
+
+        <ul class="bento">
+          <li class="bento__item bento__item--hero reveal">
+            <a class="card card--acid" data-service="Combo corte + barba" href="https://wa.me/503XXXXXXXX?text=Hola%20Fresco%2C%20quiero%20el%20Combo%20corte%20%2B%20barba">
+              <span class="card__tag">el que todos piden</span>
+              <span class="card__name">Combo corte + barba</span>
+              <span class="card__desc">Corte o fade a elección, perfilado a navaja y toalla caliente. 70 min.</span>
+              <span class="card__foot"><span class="card__price">$22</span><span class="card__cta">Reservar <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></span>
+            </a>
+          </li>
+          <li class="bento__item reveal">
+            <a class="card" data-service="Fade" href="https://wa.me/503XXXXXXXX?text=Hola%20Fresco%2C%20quiero%20un%20Fade">
+              <span class="card__name">Fade</span>
+              <span class="card__desc">Low, mid, high, burst o taper. 45 min.</span>
+              <span class="card__foot"><span class="card__price">$15</span><span class="card__cta">Reservar <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></span>
+            </a>
+          </li>
+          <li class="bento__item reveal">
+            <a class="card card--black" data-service="Corte clásico" href="https://wa.me/503XXXXXXXX?text=Hola%20Fresco%2C%20quiero%20un%20Corte%20cl%C3%A1sico">
+              <span class="card__name">Corte clásico</span>
+              <span class="card__desc">Tijera y máquina, como lo pidas. 40 min.</span>
+              <span class="card__foot"><span class="card__price">$12</span><span class="card__cta">Reservar <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></span>
+            </a>
+          </li>
+          <li class="bento__item reveal">
+            <a class="card card--cobalt" data-service="Diseño (agregado)" href="https://wa.me/503XXXXXXXX?text=Hola%20Fresco%2C%20quiero%20agregar%20un%20Dise%C3%B1o">
+              <span class="card__name">Diseño</span>
+              <span class="card__desc">Líneas, figuras o tu idea. Se agrega a cualquier corte.</span>
+              <span class="card__foot"><span class="card__price">+$5</span><span class="card__cta">Reservar <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></span>
+            </a>
+          </li>
+          <li class="bento__item reveal">
+            <a class="card" data-service="Barba" href="https://wa.me/503XXXXXXXX?text=Hola%20Fresco%2C%20quiero%20arreglarme%20la%20Barba">
+              <span class="card__name">Barba</span>
+              <span class="card__desc">Perfilado a navaja y aceite. 25 min.</span>
+              <span class="card__foot"><span class="card__price">$8</span><span class="card__cta">Reservar <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Cómo reservar (chat simulado) -->
+    <section class="section section--black" id="como-reservar" aria-labelledby="chat-title">
+      <div class="container chat-grid">
+        <header class="section-head reveal">
+          <h2 class="section-title" id="chat-title">Tres mensajes<br>y <span class="hl">listo</span>.</h2>
+          <p class="section-lead">No hay app que descargar ni formulario que llenar. Así de rápido va una reserva real:</p>
+          <ol class="steps">
+            <li><b>1</b> Dices qué quieres y a qué hora.</li>
+            <li><b>2</b> Te ofrecemos horario y barbero.</li>
+            <li><b>3</b> Confirmas. Te recordamos 1 h antes.</li>
+          </ol>
+        </header>
+
+        <div class="phone reveal" role="group" aria-label="Ejemplo de conversación de reserva por WhatsApp">
+          <div class="phone__bar"><span class="phone__avatar" aria-hidden="true">f*</span><span><b>Fresco Barbershop</b><small>responde en minutos</small></span></div>
+          <ol class="chat" data-chat>
+            <li class="msg msg--me">Qué onda, ¿tienen espacio hoy para un fade?<time>16:02</time></li>
+            <li class="msg msg--them">¡Va! Hay 4:20 con Kevin o 5:00 con Ale. ¿Cuál te sirve?<time>16:03</time></li>
+            <li class="msg msg--me">4:20 con Kevin 🙌<time>16:03</time></li>
+            <li class="msg msg--them">Listo, apartado. Te escribimos a las 3:20 para recordarte.<time>16:04</time></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Garantía (sello giratorio) -->
+    <section class="guarantee" aria-labelledby="garantia-title">
+      <div class="container guarantee__grid">
+        <svg class="stamp" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="stamp-circle" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs>
+          <circle cx="100" cy="100" r="98" class="stamp__bg"/>
+          <circle cx="100" cy="100" r="56" class="stamp__inner"/>
+          <g class="stamp__ring">
+            <text class="stamp__text"><textPath href="#stamp-circle" textLength="470">si esperas +10 min · el corte va gratis ·</textPath></text>
+          </g>
+          <text x="100" y="114" text-anchor="middle" class="stamp__num">10'</text>
+        </svg>
+        <div class="guarantee__copy reveal">
+          <h2 class="guarantee__title" id="garantia-title">Tu hora es tu hora.</h2>
+          <p>Si llegas a tiempo y te hacemos esperar más de 10 minutos, ese corte no lo pagas. Así de en serio nos tomamos la puntualidad.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Equipo -->
+    <section class="section section--cream" id="crew" aria-labelledby="crew-title">
+      <div class="container">
+        <header class="section-head section-head--row reveal">
+          <h2 class="section-title" id="crew-title">La crew<span class="dot">.</span></h2>
+          <p class="section-lead">Elige con quién te sientas. Cada uno tiene su especialidad.</p>
+        </header>
+
+        <!-- Reemplaza .crew__photo por <img src="assets/img/barbero-1.jpg" alt="Retrato de ..."> -->
+        <ul class="crew">
+          <li class="crew__card crew__card--1 reveal">
+            <div class="crew__photo" role="img" aria-label="Kevin, especialista en fades, terminando un corte"><img class="real-photo" src="assets/img/barbero-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span aria-hidden="true">K</span></div>
+            <h3 class="crew__name">Kevin</h3>
+            <p class="crew__role">Rey del fade</p>
+            <ul class="chips" aria-label="Especialidades de Kevin"><li>burst fade</li><li>taper</li><li>diseños</li></ul>
+          </li>
+          <li class="crew__card crew__card--2 reveal">
+            <div class="crew__photo" role="img" aria-label="Alejandra, especialista en texturas, con tijera en mano"><img class="real-photo" src="assets/img/barbero-2.jpg" alt="" loading="lazy" onerror="this.remove()"><span aria-hidden="true">A</span></div>
+            <h3 class="crew__name">Ale</h3>
+            <p class="crew__role">Texturas y rizos</p>
+            <ul class="chips" aria-label="Especialidades de Ale"><li>crop</li><li>rizado</li><li>tijera</li></ul>
+          </li>
+          <li class="crew__card crew__card--3 reveal">
+            <div class="crew__photo" role="img" aria-label="Retrato de Bryan, especialista en barba"><img class="real-photo" src="assets/img/barbero-3.jpg" alt="" loading="lazy" onerror="this.remove()"><span aria-hidden="true">B</span></div>
+            <h3 class="crew__name">Bryan</h3>
+            <p class="crew__role">Barba y navaja</p>
+            <ul class="chips" aria-label="Especialidades de Bryan"><li>perfilado</li><li>toalla caliente</li></ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Galería -->
+    <section class="section section--cobalt" aria-labelledby="galeria-title">
+      <div class="container">
+        <header class="section-head section-head--row reveal">
+          <h2 class="section-title" id="galeria-title">Cortes de la semana</h2>
+          <a class="link-pill" href="https://instagram.com/" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
+            Más en Instagram
+            <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+          </a>
+        </header>
+        <!-- Reemplaza cada .tile__img por <img src="assets/img/corte-1.jpg" alt="..."> -->
+        <ul class="tiles">
+          <li class="tile tile--1 reveal"><div class="tile__img" role="img" aria-label="Fade con línea de diseño lateral"><img class="real-photo" src="assets/img/corte-1.jpg" alt="" loading="lazy" onerror="this.remove()"></div><span class="tile__label">burst fade + línea</span></li>
+          <li class="tile tile--2 reveal"><div class="tile__img" role="img" aria-label="Corte con textura arriba y degradado a los lados"><img class="real-photo" src="assets/img/corte-2.jpg" alt="" loading="lazy" onerror="this.remove()"></div><span class="tile__label">crop texturizado</span></li>
+          <li class="tile tile--3 reveal"><div class="tile__img" role="img" aria-label="Contorno de barba y nuca perfilado a navaja"><img class="real-photo" src="assets/img/corte-3.jpg" alt="" loading="lazy" onerror="this.remove()"></div><span class="tile__label">barba perfilada</span></li>
+          <li class="tile tile--4 reveal"><div class="tile__img" role="img" aria-label="Taper fade en cabello rizado"><img class="real-photo" src="assets/img/corte-4.jpg" alt="" loading="lazy" onerror="this.remove()"></div><span class="tile__label">taper en rizos</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Testimonios -->
+    <section class="section section--acid" aria-labelledby="resenas-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title" id="resenas-title">4.9 ★ y contando</h2>
+          <p class="section-lead section-lead--dark">Más de 280 reseñas en Google Maps.</p>
+        </header>
+        <ul class="reviews">
+          <li class="review reveal">
+            <p class="review__text">“Reservé en el bus de camino y llegué directo a la silla. El fade quedó de foto.”</p>
+            <p class="review__who"><span class="review__avatar" aria-hidden="true">JC</span><span><b>José C.</b> · Google Maps</span></p>
+          </li>
+          <li class="review review--tilt reveal">
+            <p class="review__text">“Kevin entendió el diseño con solo ver una captura. Ya llevo 6 meses viniendo.”</p>
+            <p class="review__who"><span class="review__avatar" aria-hidden="true">DM</span><span><b>Diego M.</b> · Instagram</span></p>
+          </li>
+          <li class="review reveal">
+            <p class="review__text">“Precio claro, buena música y sin esperar. No pido más.”</p>
+            <p class="review__who"><span class="review__avatar" aria-hidden="true">LR</span><span><b>Luis R.</b> · Google Maps</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Horario y ubicación -->
+    <section class="section section--cream" id="donde" aria-labelledby="donde-title">
+      <div class="container where">
+        <div class="where__info reveal">
+          <h2 class="section-title" id="donde-title">Dónde y cuándo<span class="dot">.</span></h2>
+          <p class="open-now" data-open-status aria-live="polite"></p>
+          <dl class="hours">
+            <div data-days="1,2,3"><dt>Lun – Mié</dt><dd>10:00 – 19:00</dd></div>
+            <div data-days="4,5"><dt>Jue – Vie</dt><dd>10:00 – 20:00</dd></div>
+            <div data-days="6"><dt>Sábado</dt><dd>08:00 – 18:00</dd></div>
+            <div data-days="0"><dt>Domingo</dt><dd>Descansamos</dd></div>
+          </dl>
+          <address class="address">
+            4ª Av. Norte #12, Paseo El Carmen<br>Santa Tecla, La Libertad
+          </address>
+        </div>
+        <div class="where__map reveal">
+          <!-- Mapa: reemplaza .map-card por un <iframe> de Google Maps (ver README) -->
+          <div class="map-card" role="img" aria-label="Mapa ilustrativo: la barbería está sobre el Paseo El Carmen, en Santa Tecla">
+            <span class="map-card__pin" aria-hidden="true"><svg class="icon"><use href="#i-pin"></use></svg></span>
+            <span class="map-card__label" aria-hidden="true">aquí estamos</span>
+          </div>
+          <a class="btn btn--black btn--block" href="https://maps.google.com/?q=Paseo+El+Carmen+Santa+Tecla" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+            Abrir en Google Maps
+            <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Preguntas frecuentes -->
+    <section class="section section--black" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <h2 class="section-title reveal" id="faq-title">¿Dudas<span class="hl">?</span></h2>
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary>¿Puedo llegar sin cita?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Sí, pero las citas tienen prioridad y puede que esperes. Con un WhatsApp de 30 segundos te ahorras la fila.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Y si llego tarde?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Te esperamos 10 minutos. Si no llegas, movemos tu cita al siguiente espacio libre sin costo. Solo avísanos.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Puedo llevar una foto de referencia?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Obvio. Mándala por WhatsApp al reservar y el barbero llega preparado.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Cómo pago?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Efectivo, tarjeta, transferencia o Bitcoin. El precio del menú es el precio final.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: CTA final -->
+    <section class="final-cta" aria-labelledby="final-title">
+      <div class="container final-cta__inner">
+        <h2 class="final-cta__title reveal" id="final-title">¿Hoy<br>o mañana<span class="hl">?</span></h2>
+        <div class="final-cta__side reveal">
+          <p>Escríbenos y te decimos qué horarios hay libres. Contestamos en minutos.</p>
+          <a class="btn btn--acid btn--lg" href="https://wa.me/503XXXXXXXX?text=Hola%20Fresco%2C%20%C2%BFqu%C3%A9%20horarios%20tienen%20libres%3F" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+            Ver horarios por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SECCIÓN: Pie de página -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="brand brand--footer">fresco<span aria-hidden="true">*</span></p>
+      <p class="site-footer__meta">© <span data-year>2026</span> Fresco Barbershop · Santa Tecla, El Salvador</p>
+      <ul class="social" aria-label="Redes sociales">
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a></li>
+        <li><a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"></use></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- SECCIÓN: WhatsApp flotante -->
+  <a class="wa-float" href="https://wa.me/503XXXXXXXX?text=Hola%20Fresco%2C%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp">
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+  </a>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

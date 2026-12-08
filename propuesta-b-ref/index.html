@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Navaja &amp; Co. Barbería — Tu corte, a tu hora | San Salvador</title>
+  <meta name="description" content="Barbería en San Salvador con cita puntual: cortes, fades, barba y afeitado con toalla caliente. Reserva por WhatsApp en segundos y sin esperar turno.">
+  <meta name="theme-color" content="#141110">
+
+  <!-- Open Graph (al compartir en redes) -->
+  <meta property="og:title" content="Navaja &amp; Co. Barbería — Tu corte, a tu hora">
+  <meta property="og:description" content="Reserva por WhatsApp y te atendemos a la hora exacta. Cortes, fades y barba en San Salvador.">
+  <meta property="og:type" content="website">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Estilos (rutas relativas: funcionan en GitHub Pages en subdirectorio) -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Activa animaciones solo si hay JS (evita parpadeo y contenido oculto sin JS) -->
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- Sprite de íconos SVG (se reutilizan con <use href="#i-...">) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 20.5l1.4-4.2A8.6 8.6 0 1 1 8 19.2l-4.5 1.3z"/><path fill="currentColor" d="M9.2 7.6c.3-.1.6 0 .7.3l.8 1.8c.1.3 0 .5-.1.7l-.6.7c.6 1.2 1.6 2.2 2.8 2.8l.7-.6c.2-.2.5-.2.7-.1l1.8.8c.3.1.4.4.3.7-.3 1-1.2 1.7-2.3 1.6-3.1-.3-5.6-2.8-5.9-5.9-.1-1.1.6-2 1.6-2.3z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="6" cy="6.5" r="2.8"/><circle cx="6" cy="17.5" r="2.8"/><path d="M8.3 8.2L20 18M8.3 15.8L20 6"/></g></symbol>
+    <symbol id="i-razor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15l9.5-9.5a2 2 0 0 1 2.8 0l1.2 1.2a2 2 0 0 1 0 2.8L8 19z"/><path d="M8 19l-2.5 2.5M11 8l5 5"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.5-3.2 8-7.5 9.5-4.3-1.5-7.5-5-7.5-9.5V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></g></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9h12v5.5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M16.5 10.5h1.5a2.5 2.5 0 0 1 0 5h-1.7M8 3.5v2.5M12 3.5v2.5"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6.6 3.5h2.6l1.4 4.3-2 1.4a12 12 0 0 0 6.2 6.2l1.4-2 4.3 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3.2l2.6 5.5 6 .7-4.4 4.1 1.2 5.9L12 16.5l-5.4 2.9 1.2-5.9-4.4-4.1 6-.7z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></g></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M14 21v-7.5h2.6l.4-3H14V8.7c0-.9.3-1.5 1.6-1.5H17V4.5a19 19 0 0 0-2.3-.1c-2.3 0-3.8 1.4-3.8 3.9v2.2H8.5v3h2.4V21"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M14 3.5v11.2a3.3 3.3 0 1 1-3.3-3.3M14 3.5c.4 2.6 2.2 4.3 4.8 4.5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- SECCIÓN: Encabezado / navegación -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Navaja &amp; Co. Barbería, ir al inicio">
+        <span class="brand__mark" aria-hidden="true">N&amp;C</span>
+        <span class="brand__name">Navaja <span>&amp;</span> Co.</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Principal">
+        <ul class="site-nav__list">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#club">Club</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#galeria">Trabajos</a></li>
+          <li><a href="#ubicacion">Horario</a></li>
+          <li><a href="#faq">Preguntas</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm site-nav__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Navaja%20%26%20Co." target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+          Reservar
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- SECCIÓN: Hero / portada -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">Barbería · Col. Escalón, San Salvador</p>
+          <h1 class="hero__title reveal" id="hero-title">
+            Tu corte,<br><span class="text-accent">a tu hora.</span>
+          </h1>
+          <p class="hero__lead reveal">
+            Reservas por WhatsApp en menos de un minuto y te sentamos a la hora exacta.
+            Sin turnos y sin esperar sentado: solo un buen corte hecho con calma.
+          </p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary btn--lg" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Navaja%20%26%20Co." target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+              Reservar por WhatsApp
+            </a>
+            <a class="btn btn--ghost btn--lg" href="https://example.com/reservas" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>
+              Reservar en línea
+              <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+            </a>
+          </div>
+          <ul class="hero__stats reveal" aria-label="Datos de la barbería">
+            <li><strong>4.9</strong><span>en Google Maps</span></li>
+            <li><strong>+8</strong><span>años de oficio</span></li>
+            <li><strong>0 min</strong><span>de espera con cita</span></li>
+          </ul>
+        </div>
+
+        <!-- Foto principal: reemplaza el placeholder por <img src="assets/img/hero.jpg" alt="..."> -->
+        <div class="hero__media reveal">
+          <div class="media-frame">
+            <div class="placeholder placeholder--hero" role="img" aria-label="Barbero realizando un fade a un cliente en la silla de la barbería">
+              <img class="real-photo" src="assets/img/hero.jpg" alt="" onerror="this.remove()">
+              <svg class="placeholder__icon" aria-hidden="true"><use href="#i-scissors"></use></svg>
+              <span class="placeholder__label">Foto principal · 4:5</span>
+            </div>
+          </div>
+          <div class="hero__badge" aria-hidden="true">
+            <svg class="icon"><use href="#i-clock"></use></svg>
+            <span>Puntualidad<br>garantizada</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Diferenciadores -->
+    <section class="features" aria-labelledby="features-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="features-title">Por qué elegirnos</h2>
+        <ul class="features__grid">
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-clock"></use></svg></span>
+            <h3 class="feature__title">Cita respetada</h3>
+            <p>Si te hacemos esperar más de 10 minutos, tu siguiente corte va por la casa.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-scissors"></use></svg></span>
+            <h3 class="feature__title">Barberos certificados</h3>
+            <p>Fades, texturas y barba clásica, con una capacitación nueva cada trimestre.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"></use></svg></span>
+            <h3 class="feature__title">Higiene real</h3>
+            <p>Herramienta esterilizada y una navaja desechable para cada cliente.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-coffee"></use></svg></span>
+            <h3 class="feature__title">Bebida de cortesía</h3>
+            <p>Café de altura salvadoreño o una bebida fría mientras te atendemos.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Servicios y precios -->
+    <section class="section services" id="servicios" aria-labelledby="services-title">
+      <span class="ghost-word" aria-hidden="true">Servicios</span>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Servicios y precios</p>
+          <h2 class="section-title" id="services-title">Precios claros,<br>sin sorpresas</h2>
+          <p class="section-lead">Todos los precios incluyen el lavado y el peinado. Toca cualquier servicio para reservarlo por WhatsApp.</p>
+        </header>
+
+        <div class="services__grid">
+          <div class="price-group reveal">
+            <h3 class="price-group__title">
+              <svg class="icon" aria-hidden="true"><use href="#i-scissors"></use></svg> Cabello
+            </h3>
+            <ul class="price-list">
+              <li>
+                <a class="price-item" data-service="Corte clásico" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20un%20Corte%20cl%C3%A1sico">
+                  <span class="price-item__name">Corte clásico</span>
+                  <span class="price-item__meta">40 min · Tijera y máquina</span>
+                  <span class="price-item__price">$12</span>
+                </a>
+              </li>
+              <li>
+                <a class="price-item" data-service="Fade / degradado" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20un%20Fade">
+                  <span class="price-item__name">Fade / degradado</span>
+                  <span class="price-item__meta">45 min · Low, mid o high</span>
+                  <span class="price-item__price">$15</span>
+                </a>
+              </li>
+              <li>
+                <a class="price-item" data-service="Corte + diseño" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20un%20Corte%20con%20dise%C3%B1o">
+                  <span class="price-item__name">Corte + diseño</span>
+                  <span class="price-item__meta">55 min · Líneas o figuras</span>
+                  <span class="price-item__price">$18</span>
+                </a>
+              </li>
+              <li>
+                <a class="price-item" data-service="Corte infantil" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20un%20Corte%20infantil">
+                  <span class="price-item__name">Corte infantil</span>
+                  <span class="price-item__meta">30 min · Hasta 12 años</span>
+                  <span class="price-item__price">$10</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="price-group reveal">
+            <h3 class="price-group__title">
+              <svg class="icon" aria-hidden="true"><use href="#i-razor"></use></svg> Barba y combos
+            </h3>
+            <ul class="price-list">
+              <li>
+                <a class="price-item" data-service="Perfilado de barba" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20un%20Perfilado%20de%20barba">
+                  <span class="price-item__name">Perfilado de barba</span>
+                  <span class="price-item__meta">25 min · Navaja y aceite</span>
+                  <span class="price-item__price">$8</span>
+                </a>
+              </li>
+              <li>
+                <a class="price-item" data-service="Afeitado con toalla caliente" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20un%20Afeitado%20con%20toalla%20caliente">
+                  <span class="price-item__name">Afeitado con toalla caliente</span>
+                  <span class="price-item__meta">35 min · Ritual completo</span>
+                  <span class="price-item__price">$12</span>
+                </a>
+              </li>
+              <li>
+                <a class="price-item price-item--featured" data-service="Combo corte + barba" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20un%20Combo%20corte%20%2B%20barba">
+                  <span class="price-item__name">Combo corte + barba <span class="tag">Más pedido</span></span>
+                  <span class="price-item__meta">70 min · Incluye toalla caliente</span>
+                  <span class="price-item__price">$22</span>
+                </a>
+              </li>
+              <li>
+                <a class="price-item" data-service="Mascarilla negra + limpieza" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20una%20Mascarilla%20negra">
+                  <span class="price-item__name">Mascarilla negra + limpieza</span>
+                  <span class="price-item__meta">20 min · Complemento</span>
+                  <span class="price-item__price">$6</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Franja CTA intermedia -->
+    <section class="cta-strip" aria-label="Reserva rápida">
+      <div class="container cta-strip__inner reveal">
+        <p class="cta-strip__text">¿Tienes 30 segundos? Con eso alcanza para apartar tu silla.</p>
+        <a class="btn btn--dark" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Navaja%20%26%20Co." target="_blank" rel="noopener">
+          Escribir por WhatsApp
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Promoción y membresía -->
+    <section class="section section--light club" id="club" aria-labelledby="club-title">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--ink">Promociones</p>
+          <h2 class="section-title" id="club-title">Primera visita o cliente fijo:<br>aquí ganas tú</h2>
+        </header>
+
+        <div class="club__grid">
+          <!-- Bono de primera visita -->
+          <article class="offer reveal">
+            <p class="offer__kicker">Bono de bienvenida</p>
+            <h3 class="offer__title">20% de descuento en tu primer corte</h3>
+            <p class="offer__text">Solo dinos «Vengo por primera vez» al reservar por WhatsApp. Aplica en cualquier servicio de cabello.</p>
+            <a class="btn btn--outline-dark" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20vengo%20por%20primera%20vez%20y%20quiero%20usar%20mi%2020%25%20de%20descuento" target="_blank" rel="noopener">
+              Usar mi bono
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+          </article>
+
+          <!-- Membresía mensual -->
+          <article class="plan reveal">
+            <div class="plan__head">
+              <p class="plan__kicker">Membresía mensual</p>
+              <h3 class="plan__title">Club Navaja</h3>
+              <p class="plan__price"><span class="plan__amount">$35</span><span class="plan__period">/ mes</span></p>
+              <p class="plan__save">Te ahorras hasta $14 cada mes</p>
+            </div>
+            <ul class="plan__list">
+              <li>2 cortes al mes, del estilo que prefieras</li>
+              <li>1 perfilado de barba</li>
+              <li>Prioridad para agendar sábados</li>
+              <li>10% de descuento en productos</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20me%20interesa%20la%20membres%C3%ADa%20Club%20Navaja" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+              Quiero unirme
+            </a>
+            <p class="plan__note">Sin plazo forzoso. Cancelas cuando quieras.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Equipo -->
+    <section class="section team" id="equipo" aria-labelledby="team-title">
+      <span class="ghost-word" aria-hidden="true">Equipo</span>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">El equipo</p>
+          <h2 class="section-title" id="team-title">Manos que saben<br>lo que hacen</h2>
+          <p class="section-lead">Puedes elegir a tu barbero al reservar. Cada uno tiene su especialidad.</p>
+        </header>
+
+        <ul class="team__grid">
+          <!-- Reemplaza cada placeholder por <img src="assets/img/barbero-1.jpg" alt="Retrato de ..."> -->
+          <li class="barber reveal">
+            <div class="barber__photo placeholder placeholder--portrait" role="img" aria-label="Retrato de Carlos Rivas, barbero principal">
+              <img class="real-photo" src="assets/img/barbero-1.jpg" alt="" loading="lazy" onerror="this.remove()">
+              <span class="placeholder__initials" aria-hidden="true">CR</span>
+            </div>
+            <div class="barber__body">
+              <h3 class="barber__name">Carlos Rivas</h3>
+              <p class="barber__role">Barbero principal · 12 años</p>
+              <p class="barber__skill">Fades y diseños a navaja</p>
+            </div>
+          </li>
+          <li class="barber reveal">
+            <div class="barber__photo placeholder placeholder--portrait" role="img" aria-label="Retrato de Diego Hernández, especialista en barba">
+              <img class="real-photo" src="assets/img/barbero-2.jpg" alt="" loading="lazy" onerror="this.remove()">
+              <span class="placeholder__initials" aria-hidden="true">DH</span>
+            </div>
+            <div class="barber__body">
+              <h3 class="barber__name">Diego Hernández</h3>
+              <p class="barber__role">Especialista en barba · 8 años</p>
+              <p class="barber__skill">Afeitado clásico y perfilado</p>
+            </div>
+          </li>
+          <li class="barber reveal">
+            <div class="barber__photo placeholder placeholder--portrait" role="img" aria-label="Retrato de Andrés Molina, estilista de cortes con textura">
+              <img class="real-photo" src="assets/img/barbero-3.jpg" alt="" loading="lazy" onerror="this.remove()">
+              <span class="placeholder__initials" aria-hidden="true">AM</span>
+            </div>
+            <div class="barber__body">
+              <h3 class="barber__name">Andrés Molina</h3>
+              <p class="barber__role">Estilista · 6 años</p>
+              <p class="barber__skill">Texturas, crops y cabello rizado</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Galería de trabajos -->
+    <section class="section section--alt gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow">Trabajos recientes</p>
+            <h2 class="section-title" id="gallery-title">Mira antes<br>de sentarte</h2>
+          </div>
+          <a class="link-arrow" href="https://instagram.com/" target="_blank" rel="noopener">
+            Ver más en Instagram
+            <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+            <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+          </a>
+        </header>
+
+        <!-- Reemplaza cada placeholder por <img src="assets/img/trabajo-1.jpg" alt="..."> -->
+        <ul class="gallery__grid">
+          <li class="gallery__item gallery__item--tall reveal"><div class="placeholder placeholder--g1" role="img" aria-label="Low fade con textura arriba, vista lateral"><img class="real-photo" src="assets/img/trabajo-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="placeholder__tag">Low fade</span></div></li>
+          <li class="gallery__item reveal"><div class="placeholder placeholder--g2" role="img" aria-label="Contorno de barba y nuca perfilado con navaja"><img class="real-photo" src="assets/img/trabajo-2.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="placeholder__tag">Barba perfilada</span></div></li>
+          <li class="gallery__item reveal"><div class="placeholder placeholder--g3" role="img" aria-label="Corte con textura y volumen arriba"><img class="real-photo" src="assets/img/trabajo-3.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="placeholder__tag">Crop texturizado</span></div></li>
+          <li class="gallery__item gallery__item--wide reveal"><div class="placeholder placeholder--g4" role="img" aria-label="Taper fade con diseño de línea a navaja"><img class="real-photo" src="assets/img/trabajo-4.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="placeholder__tag">Taper + diseño</span></div></li>
+          <li class="gallery__item reveal"><div class="placeholder placeholder--g5" role="img" aria-label="Afeitado clásico de barba con navaja"><img class="real-photo" src="assets/img/trabajo-5.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="placeholder__tag">Afeitado a navaja</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Testimonios -->
+    <section class="section testimonials" aria-labelledby="testimonials-title">
+      <span class="ghost-word" aria-hidden="true">Clientes</span>
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow">Lo que dicen</p>
+          <h2 class="section-title" id="testimonials-title">4.9 de 5 en más de<br>320 reseñas</h2>
+        </header>
+
+        <ul class="testimonials__track" aria-label="Testimonios de clientes">
+          <li class="quote reveal">
+            <div class="quote__stars" role="img" aria-label="5 de 5 estrellas">
+              <svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg>
+            </div>
+            <blockquote class="quote__text">
+              <p>“Reservé a las 6:30, llegué a las 6:28 y a las 6:30 ya estaba en la silla. Así de simple. El fade, impecable.”</p>
+            </blockquote>
+            <p class="quote__author"><span class="quote__avatar" aria-hidden="true">JM</span> José M. <span>· Cliente desde 2022</span></p>
+          </li>
+          <li class="quote reveal">
+            <div class="quote__stars" role="img" aria-label="5 de 5 estrellas">
+              <svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg>
+            </div>
+            <blockquote class="quote__text">
+              <p>“Los encontré por Instagram y ya no me cambio. Diego me arregló la barba como nadie lo había hecho.”</p>
+            </blockquote>
+            <p class="quote__author"><span class="quote__avatar" aria-hidden="true">RA</span> Ricardo A. <span>· Miembro del Club</span></p>
+          </li>
+          <li class="quote reveal">
+            <div class="quote__stars" role="img" aria-label="5 de 5 estrellas">
+              <svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg><svg aria-hidden="true"><use href="#i-star"></use></svg>
+            </div>
+            <blockquote class="quote__text">
+              <p>“Llevo a mi hijo y me corto yo al mismo tiempo. Un ambiente tranquilo, limpio, y te ofrecen café.”</p>
+            </blockquote>
+            <p class="quote__author"><span class="quote__avatar" aria-hidden="true">FG</span> Fernando G. <span>· Cliente frecuente</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Horario y ubicación -->
+    <section class="section section--light location" id="ubicacion" aria-labelledby="location-title">
+      <div class="container location__grid">
+        <div class="location__info reveal">
+          <p class="eyebrow eyebrow--ink">Horario y ubicación</p>
+          <h2 class="section-title" id="location-title">Pasa por tu corte</h2>
+
+          <p class="open-status" data-open-status aria-live="polite"></p>
+
+          <table class="hours">
+            <caption class="visually-hidden">Horario de atención</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Lunes</th><td>10:00 – 19:00</td></tr>
+              <tr data-day="2"><th scope="row">Martes</th><td>10:00 – 19:00</td></tr>
+              <tr data-day="3"><th scope="row">Miércoles</th><td>10:00 – 19:00</td></tr>
+              <tr data-day="4"><th scope="row">Jueves</th><td>10:00 – 20:00</td></tr>
+              <tr data-day="5"><th scope="row">Viernes</th><td>10:00 – 20:00</td></tr>
+              <tr data-day="6"><th scope="row">Sábado</th><td>08:00 – 18:00</td></tr>
+              <tr data-day="0"><th scope="row">Domingo</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+
+          <ul class="contact-list">
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+              <span>Paseo General Escalón #1234, local 5<br>Col. Escalón, San Salvador</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+              <a href="tel:+503XXXXXXXX">+503 XXXX-XXXX</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Mapa: reemplaza por un <iframe> de Google Maps si lo deseas (ver README) -->
+        <div class="location__map reveal">
+          <div class="map-placeholder" role="img" aria-label="Mapa ilustrativo de la ubicación de la barbería en la Colonia Escalón">
+            <span class="map-placeholder__pin" aria-hidden="true"><svg class="icon"><use href="#i-pin"></use></svg></span>
+          </div>
+          <a class="btn btn--dark btn--block" href="https://maps.google.com/?q=Paseo+General+Escalon+San+Salvador" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+            Cómo llegar en Google Maps
+            <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Preguntas frecuentes -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <header class="section-head reveal">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 class="section-title" id="faq-title">Antes de<br>reservar</h2>
+          <p class="section-lead">¿No encuentras tu respuesta? Escríbenos y te respondemos en minutos.</p>
+        </header>
+
+        <div class="faq__list">
+          <details class="faq-item reveal">
+            <summary>¿Necesito cita o puedo llegar sin reservar?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq-item__body"><p>Atendemos primero a quien tiene cita. Si llegas sin reservar te atendemos en el siguiente espacio libre, aunque eso puede significar esperar. Con cita, no esperas.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>¿Qué pasa si llego tarde?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq-item__body"><p>Te guardamos el espacio por 10 minutos. Si se te complica, avísanos por WhatsApp y movemos tu cita sin costo.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>¿Qué formas de pago aceptan?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq-item__body"><p>Efectivo, tarjeta de crédito o débito, transferencia y Bitcoin.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>¿Puedo elegir a mi barbero?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq-item__body"><p>Sí. Dinos el nombre al reservar y te damos los horarios disponibles de ese barbero.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>¿Hay parqueo?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq-item__body"><p>Sí, hay parqueo gratuito frente al local para clientes.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: CTA final -->
+    <section class="final-cta" aria-labelledby="final-cta-title">
+      <div class="container final-cta__inner reveal">
+        <h2 class="final-cta__title" id="final-cta-title">Tu silla te está esperando.<br><span class="text-accent">Tú no tendrás que esperar.</span></h2>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Navaja%20%26%20Co." target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+            Reservar por WhatsApp
+          </a>
+          <a class="btn btn--ghost btn--lg" href="https://example.com/reservas" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>
+            Reservar en línea
+            <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SECCIÓN: Pie de página -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <a class="brand" href="#top" aria-label="Navaja &amp; Co. Barbería, volver arriba">
+          <span class="brand__mark" aria-hidden="true">N&amp;C</span>
+          <span class="brand__name">Navaja <span>&amp;</span> Co.</span>
+        </a>
+        <p class="site-footer__tag">Barbería con cita puntual en San Salvador.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <ul class="site-footer__links">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#club">Club Navaja</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#ubicacion">Horario</a></li>
+        </ul>
+      </nav>
+      <ul class="social" aria-label="Redes sociales">
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a></li>
+        <li><a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg></a></li>
+        <li><a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"></use></svg></a></li>
+      </ul>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>© <span data-year>2026</span> Navaja &amp; Co. Barbería. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- SECCIÓN: Botón flotante de WhatsApp -->
+  <a class="wa-float" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Navaja%20%26%20Co." target="_blank" rel="noopener" aria-label="Reservar cita por WhatsApp">
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+    <span class="wa-float__label" aria-hidden="true">Reservar</span>
+  </a>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

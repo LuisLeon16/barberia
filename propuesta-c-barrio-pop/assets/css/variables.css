@@ -1,0 +1,76 @@
+/* =========================================================
+   FRESCO — Tokens de diseño (Propuesta C · «Barrio Pop»)
+   Cambia paleta, tipografía o espaciado SOLO aquí.
+   ========================================================= */
+:root {
+  /* ---------- Paleta ---------- */
+  --color-cobalt:   #1E3CFF; /* protagonista: portada y CTA final. Crema encima = 6.2:1 */
+  --color-cobalt-2: #1530D9; /* hover / variación */
+  --color-cream:    #FFF4E0; /* fondo de lectura: cálido, no blanco clínico */
+  --color-cream-2:  #F5E6C8; /* tarjetas sobre crema */
+  --color-black:    #0E0E10; /* texto, bordes y sombras duras */
+  --color-black-2:  #1D1D22; /* superficies sobre negro */
+  --color-acid:     #E6FF3D; /* acento inesperado: stickers y CTA. Negro encima = 17:1; sobre cobalto = 6:1 */
+  --color-acid-2:   #D4F020;
+  --color-pink:     #FF8FB1; /* acento secundario solo decorativo (stickers, sin texto pequeño) */
+
+  --color-text:        var(--color-black);
+  --color-text-muted:  #4A4741; /* texto secundario sobre crema (8.6:1) */
+  --color-text-invert: var(--color-cream);
+  --color-text-invert-muted: #C9C3B6; /* secundario sobre negro (10:1) */
+
+  --color-whatsapp: #1E9E4F;
+  --color-focus:    var(--color-acid);
+  --color-focus-on-light: var(--color-cobalt);
+
+  /* ---------- Tipografía (máx. 2 familias) ---------- */
+  --font-display: "Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --font-body:    "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --fs-xs:   0.8125rem;
+  --fs-sm:   0.9375rem;
+  --fs-base: 1rem;
+  --fs-lg:   1.1875rem;
+  --fs-h3:   clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --fs-h2:   clamp(2.5rem, 1.6rem + 4.4vw, 5.5rem);
+  --fs-mega: clamp(4.25rem, 1.8rem + 12vw, 12.5rem);
+
+  --lh-tight: 0.86;
+  --lh-snug:  1.15;
+  --lh-body:  1.6;
+
+  /* ---------- Espaciado ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --section-y: clamp(4rem, 3rem + 5vw, 8rem);
+  --gutter:    clamp(1.25rem, 0.7rem + 2.2vw, 2.5rem);
+  --container: 1240px;
+
+  /* ---------- Forma: bordes gruesos y sombras duras ---------- */
+  --border: 2.5px solid var(--color-black);
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --shadow-hard:    5px 5px 0 var(--color-black);
+  --shadow-hard-lg: 9px 9px 0 var(--color-black);
+
+  /* ---------- Movimiento ---------- */
+  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1); /* ligero rebote */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-base: 320ms;
+  --dur-slow: 700ms;
+  --marquee-speed: 28s;
+  --stamp-speed: 18s;
+
+  --z-header: 50;
+  --z-float: 60;
+}
